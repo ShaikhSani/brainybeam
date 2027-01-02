@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block title %}Product Origin | KisaanSay{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <h1 class="text-success">Product Origin</h1>
+
+    <p>
+        At KisaanSay, we aim to provide customers with
+        information about the origin of grocery products.
+    </p>
+
+    <h4>Transparent Product Sourcing</h4>
+
+    <p>
+        Product information can include its source location,
+        associated farmer enterprise and other available
+        sourcing details.
+    </p>
+
+    <h4>Our Grocery Groups</h4>
+
+    <ul>
+        <li>Fruits</li>
+        <li>Vegetables</li>
+        <li>Grains</li>
+        <li>Pulses</li>
+        <li>Spices</li>
+        <li>Organic Grocery Products</li>
+    </ul>
+
+    <a href="{% url 'farmer_enterprises' %}"
+       class="btn btn-success">
+        View Farmer Enterprises
+    </a>
+
+</div>
+
+{% endblock %}

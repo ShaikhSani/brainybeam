@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block title %}Shop | KisaanSay{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <h1 class="text-success text-center">
+        Our Grocery Store
+    </h1>
+
+    <p class="text-center">
+        Explore different grocery product groups.
+    </p>
+
+    <div class="row g-4 mt-3">
+
+        {% for category in categories %}
+
+        <div class="col-md-4">
+
+            <div class="card h-100 shadow-sm">
+
+                <div class="card-body">
+
+                    <h4>{{ category.name }}</h4>
+
+                    <p>{{ category.description }}</p>
+
+                    <a href="{% url 'shop' %}"
+                       class="btn btn-success">
+                        Explore
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        {% empty %}
+
+        <p class="text-center">
+            Grocery categories will be available soon.
+        </p>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock %}

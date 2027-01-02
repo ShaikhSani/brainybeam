@@ -1,20 +1,54 @@
 {% extends 'base.html' %}
 
+{% block title %}Home | KisaanSay{% endblock %}
+
 {% block content %}
 
-<div class="text-center mt-5">
-    <h1>Welcome to KisaanSay</h1>
+<section class="container text-center py-5">
 
-    <h3>Fresh Organic Groceries Directly from Farmers</h3>
+    <h1 class="text-success fw-bold">
+        Welcome to KisaanSay
+    </h1>
 
-    <p>
-        Shop fresh fruits, vegetables, grains,
-        pulses and other organic grocery products.
+    <h3>Fresh Groceries Directly from Farmers</h3>
+
+    <p class="mt-3">
+        Discover quality grocery products and learn
+        about the farmers and enterprises behind them.
     </p>
 
-    <a href="/products/" class="btn btn-success">
-        Shop Now
+    <a href="{% url 'shop' %}" class="btn btn-success">
+        Explore Products
     </a>
-</div>
+
+    <a href="{% url 'farmer_enterprises' %}"
+       class="btn btn-outline-success">
+        Meet Our Farmers
+    </a>
+
+</section>
+
+<section class="container py-4">
+
+    <div class="row text-center g-4">
+
+        <div class="col-md-4">
+            <h4>Quality Products</h4>
+            <p>Explore our grocery collection.</p>
+        </div>
+
+        <div class="col-md-4">
+            <h4>Farmer Enterprises</h4>
+            <p>Discover the enterprises behind our products.</p>
+        </div>
+
+        <div class="col-md-4">
+            <h4>Convenient Delivery</h4>
+            <p>Learn about our delivery services.</p>
+        </div>
+
+    </div>
+
+</section>
 
 {% endblock %}
